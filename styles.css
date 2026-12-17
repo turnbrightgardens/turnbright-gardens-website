@@ -82,20 +82,19 @@ a {
   place-items: center;
   width: 64px;
   height: 64px;
-  padding: 5px;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 50%;
-  background: #fbfaf6;
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1), 0 8px 22px rgba(0, 0, 0, 0.28);
-  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
 }
 
 .brand-logo {
-  width: 54px;
-  height: 54px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
   object-position: center;
-  transform: translateX(-2px);
 }
 
 .legal-hero {
@@ -2147,12 +2146,12 @@ h3 {
   .brand-logo-wrap {
     width: 60px;
     height: 60px;
-    padding: 5px;
+    padding: 0;
   }
 
   .brand-logo {
-    width: 50px;
-    height: 50px;
+    width: 60px;
+    height: 60px;
   }
 
   .hero {
@@ -3945,12 +3944,12 @@ body:has(.analytics-choice:not([hidden])) {
   .brand-logo-wrap {
     width: 48px;
     height: 48px;
-    padding: 4px;
+    padding: 0;
   }
 
   .brand-logo {
-    width: 40px;
-    height: 40px;
+    width: 48px;
+    height: 48px;
   }
 
   .site-header .header-phone {
