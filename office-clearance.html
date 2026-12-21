@@ -253,7 +253,7 @@
   </head>
   <body>
     <header class="site-header solid-header">
-      <a class="brand" href="index.html" aria-label="TurnBright home">
+      <a class="brand" href="/" aria-label="TurnBright home">
         <span class="brand-logo-wrap">
           <img class="brand-logo" src="assets/turnbright-logo-mark.svg" alt="" width="303" height="303" />
         </span>
@@ -266,7 +266,7 @@
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle active" type="button" aria-expanded="false" aria-controls="nav-services-menu" aria-haspopup="true" aria-label="Services menu">
             <span class="nav-dropdown-label">Services</span>
@@ -278,14 +278,14 @@
             <span class="nav-dropdown-divider" aria-hidden="true"></span>
             <a href="/office-clearance" class="active" aria-current="page">Office Clearance London</a>
             <a href="/probate-clearance">Probate Clearance</a>
-            <a href="gardening.html">Gardening</a>
-            <a href="landscaping.html">Landscaping</a>
+            <a href="/gardening">Gardening</a>
+            <a href="/landscaping">Landscaping</a>
           </div>
         </div>
-        <a href="areas.html">Areas</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="faq.html">FAQ</a>
-        <a class="contact-nav-link" href="contact.html">Contact Us</a>
+        <a href="/areas">Areas</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/faq">FAQ</a>
+        <a class="contact-nav-link" href="/contact">Contact Us</a>
       </nav>
     </header>
 
@@ -301,6 +301,7 @@
         <div class="hero-actions">
           <a class="button primary" href="tel:02080641412"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" /></svg><span>Call 020 8064 1412</span></a>
           <a class="button whatsapp" href="https://wa.me/447877056734?text=Hi%2C%20I%27d%20like%20to%20get%20a%20quote%20for%20an%20office%20clearance" target="_blank" rel="noopener"><span>WhatsApp your photos</span></a>
+          <a class="button secondary" href="#quote">Quick quote</a>
         </div>
         <p class="clearance-hero-trust">Fully insured &middot; CBDU429791 &middot; Free photo quotes &middot; Evenings &amp; weekends</p>
       </section>
@@ -384,7 +385,7 @@
           <div class="quote-form-intro">
             <p class="eyebrow">Quick quote</p>
             <h2 id="quote-form-title">Send photos for a quote</h2>
-            <p>Photos, floor and postcode are enough. We reply the same day when we can.</p>
+            <p>Photos and postcode are enough. Floor is optional. We reply the same day when we can.</p>
           </div>
           <form class="quote-form" name="quote" method="POST" action="/thank-you.html" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="quote" />
@@ -399,9 +400,9 @@
               <label class="quote-span-2">Postcode
                 <input type="text" name="postcode" autocomplete="postal-code" required />
               </label>
-              <label>Floor
-                <select name="floor" required>
-                  <option value="" disabled selected>Select floor</option>
+              <label>Floor (optional)
+                <select name="floor">
+                  <option value="" selected>Select floor (optional)</option>
                   <option value="Ground floor">Ground floor</option>
                   <option value="1st floor">1st floor</option>
                   <option value="2nd floor">2nd floor</option>
@@ -464,7 +465,19 @@
           <span>Northwood</span>
           <span>Woodford</span>
         </div>
-        <p class="clearance-areas-link">Not listed? Send your postcode. <a class="text-link" href="areas.html">All areas</a> &middot; <a class="text-link" href="/house-clearance">House clearance</a> &middot; <a class="text-link" href="/house-clearance-camden">Camden</a> &middot; <a class="text-link" href="/house-clearance-islington">Islington</a> &middot; <a class="text-link" href="/house-clearance-barnet">Barnet</a> &middot; <a class="text-link" href="/house-clearance-enfield">Enfield</a> &middot; <a class="text-link" href="/house-clearance-hertfordshire">Hertfordshire</a> &middot; <a class="text-link" href="/probate-clearance">Probate clearance</a> &middot; <a class="text-link" href="/rubbish-removal">Rubbish removal</a></p>
+        <p class="clearance-areas-link">Not listed? Send your postcode. <a class="text-link" href="/areas">All areas</a> &middot; <a class="text-link" href="/house-clearance">House clearance</a> &middot; <a class="text-link" href="/house-clearance-camden">Camden</a> &middot; <a class="text-link" href="/house-clearance-islington">Islington</a> &middot; <a class="text-link" href="/house-clearance-barnet">Barnet</a> &middot; <a class="text-link" href="/house-clearance-enfield">Enfield</a> &middot; <a class="text-link" href="/house-clearance-hertfordshire">Hertfordshire</a> &middot; <a class="text-link" href="/probate-clearance">Probate clearance</a> &middot; <a class="text-link" href="/rubbish-removal">Rubbish removal</a></p>
+      </section>
+
+      <section class="section clearance-why-section" aria-labelledby="office-north-london-title">
+        <div class="section-heading">
+          <p class="eyebrow">North London and Barnet</p>
+          <h2 id="office-north-london-title">Office clearance in North London and Barnet</h2>
+          <p class="clearance-work-intro">
+            TurnBright clears offices, studios and small commercial units across North London and Barnet, including East Barnet, High Barnet, Finchley and nearby towns.
+            We remove desks, chairs, filing cabinets and IT equipment, then take the waste away as a licensed waste carrier.
+            Send photos, the floor level and your postcode for a free quote. Evening and weekend slots can be arranged when the building is quieter.
+          </p>
+        </div>
       </section>
 
       <section class="section clearance-faq-section" aria-labelledby="office-faq-title">
@@ -487,7 +500,7 @@
           </details>
           <details>
             <summary>Do you clear offices outside Central London?</summary>
-            <p>Yes. We cover Central London and the City, and also Barnet, Enfield, Watford and the wider areas on our <a href="areas.html">Areas</a> page.</p>
+            <p>Yes. We cover Central London and the City, and also Barnet, Enfield, Watford and the wider areas on our <a href="/areas">Areas</a> page.</p>
           </details>
           <details>
             <summary>How do I get a quote for office clearance?</summary>
@@ -516,16 +529,16 @@
         <p>Registered waste carrier: CBDU429791</p>
       </div>
       <div class="footer-links">
-        <a href="gardening.html">Gardening</a>
-        <a href="landscaping.html">Landscaping</a>
+        <a href="/gardening">Gardening</a>
+        <a href="/landscaping">Landscaping</a>
         <a href="/house-clearance">House Clearance</a>
         <a href="/probate-clearance">Probate Clearance</a>
         <a href="/office-clearance">Office Clearance</a>
         <a href="/rubbish-removal">Rubbish Removal</a>
-        <a href="areas.html">Areas We Cover</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="/areas">Areas We Cover</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+        <a href="/terms">Terms &amp; Conditions</a>
         <a href="safeguarding-policy.html">Safeguarding Policy</a>
         <a href="complaints-procedure.html">Complaints Procedure</a>
         <a href="https://wa.me/447877056734">WhatsApp</a>

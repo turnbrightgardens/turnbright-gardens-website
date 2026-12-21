@@ -52,7 +52,7 @@
   </head>
   <body>
     <header class="site-header solid-header">
-      <a class="brand" href="index.html" aria-label="TurnBright home">
+      <a class="brand" href="/" aria-label="TurnBright home">
         <span class="brand-logo-wrap">
           <img class="brand-logo" src="assets/turnbright-logo-mark.svg" alt="" width="303" height="303" />
         </span>
@@ -65,7 +65,7 @@
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="nav-services-menu" aria-haspopup="true" aria-label="Services menu">
             <span class="nav-dropdown-label">Services</span>
@@ -77,14 +77,14 @@
             <span class="nav-dropdown-divider" aria-hidden="true"></span>
             <a href="/office-clearance">Office Clearance London</a>
             <a href="/probate-clearance">Probate Clearance</a>
-            <a href="gardening.html">Gardening</a>
-            <a href="landscaping.html">Landscaping</a>
+            <a href="/gardening">Gardening</a>
+            <a href="/landscaping">Landscaping</a>
           </div>
         </div>
-        <a href="areas.html">Areas</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="faq.html">FAQ</a>
-        <a class="active contact-nav-link" href="contact.html">Contact Us</a>
+        <a href="/areas">Areas</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/faq">FAQ</a>
+        <a class="active contact-nav-link" href="/contact">Contact Us</a>
       </nav>
     </header>
 
@@ -108,7 +108,7 @@
           </p>
           <div class="contact-actions left-actions">
             <a class="button primary" href="tel:02080641412">Call 020 8064 1412</a>
-            <a class="button whatsapp" href="https://wa.me/447877056734">
+            <a class="button whatsapp" href="https://wa.me/447877056734?text=Hi%2C%20I%27d%20like%20to%20get%20a%20quote">
               <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M19.1 4.9A9.8 9.8 0 0 0 3.7 16.7L2.5 21.2l4.6-1.2A9.8 9.8 0 0 0 19.1 4.9Zm-7.2 14.1a7.3 7.3 0 0 1-3.7-1l-.3-.2-2.7.7.7-2.6-.2-.3a7.3 7.3 0 1 1 6.2 3.4Zm4-5.5c-.2-.1-1.3-.6-1.5-.7-.2-.1-.4-.1-.6.1s-.6.7-.8.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z" />
               </svg>
@@ -140,10 +140,10 @@
           </ul>
         </div>
 
-        <div class="contact-card contact-form-card">
+        <div class="contact-card contact-form-card" id="quote">
           <p class="eyebrow">Quick contact form</p>
           <h2>Send us a message</h2>
-          <form class="contact-form" name="contact" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+          <form class="contact-form" name="contact" method="POST" action="/thank-you.html" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="contact" />
             <p class="hidden-field">
               <label>Do not fill this in <input name="bot-field" /></label>
@@ -154,8 +154,8 @@
                 <input type="text" name="name" autocomplete="name" required />
               </label>
               <label>
-                Email
-                <input type="email" name="email" autocomplete="email" required />
+                Email (optional)
+                <input type="email" name="email" autocomplete="email" />
               </label>
               <label>
                 Phone number
@@ -189,6 +189,10 @@
               ></textarea>
             </label>
             <p id="message-limit" class="form-hint">Maximum 200 words.</p>
+            <label>
+              Photos (optional)
+              <input type="file" name="photo" accept="image/*" />
+            </label>
             <button class="button primary" type="submit">Send message</button>
           </form>
         </div>
@@ -384,15 +388,15 @@
         <p>Registered waste carrier: CBDU429791</p>
       </div>
       <div class="footer-links">
-        <a href="gardening.html">Gardening</a>
-        <a href="landscaping.html">Landscaping</a>
+        <a href="/gardening">Gardening</a>
+        <a href="/landscaping">Landscaping</a>
         <a href="/house-clearance">House Clearance</a>
         <a href="/probate-clearance">Probate Clearance</a>
         <a href="/rubbish-removal">Rubbish Removal</a>
-        <a href="areas.html">Areas We Cover</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="/areas">Areas We Cover</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+        <a href="/terms">Terms &amp; Conditions</a>
         <a href="safeguarding-policy.html">Safeguarding Policy</a>
         <a href="complaints-procedure.html">Complaints Procedure</a>
         <a href="https://wa.me/447877056734">WhatsApp</a>
