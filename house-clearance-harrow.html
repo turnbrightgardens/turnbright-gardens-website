@@ -184,11 +184,51 @@
         ]
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which parts of Harrow do you cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We cover the London Borough of Harrow, including Harrow Town, Wealdstone, Pinner, Stanmore, Kenton, Rayners Lane and nearby Northwood. Send your postcode to confirm availability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does house clearance in Harrow cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clearances start from £50 for a small pile of waste. Larger jobs are priced on volume, access, floor level and parking, with a free quote before any work begins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you clear lofts and garages in Harrow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We clear lofts, garages and sheds as part of a house clearance or as a smaller load. Photos help us quote accurately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer probate clearance in Harrow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We work at the family’s pace, collect keys from executors or solicitors when needed, and set aside keepsakes before the rest is cleared."
+            }
+          }
+        ]
+      }
+    </script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header solid-header">
-      <a class="brand" href="index.html" aria-label="TurnBright home">
+      <a class="brand" href="/" aria-label="TurnBright home">
         <span class="brand-logo-wrap">
           <img class="brand-logo" src="assets/turnbright-logo-mark.svg" alt="" width="303" height="303" />
         </span>
@@ -201,7 +241,7 @@
         <span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle active" type="button" aria-expanded="false" aria-controls="nav-services-menu" aria-haspopup="true" aria-label="Services menu">
             <span class="nav-dropdown-label">Services</span>
@@ -213,14 +253,14 @@
             <span class="nav-dropdown-divider" aria-hidden="true"></span>
             <a href="/office-clearance">Office Clearance London</a>
             <a href="/probate-clearance">Probate Clearance</a>
-            <a href="gardening.html">Gardening</a>
-            <a href="landscaping.html">Landscaping</a>
+            <a href="/gardening">Gardening</a>
+            <a href="/landscaping">Landscaping</a>
           </div>
         </div>
-        <a href="areas.html">Areas</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="faq.html">FAQ</a>
-        <a class="contact-nav-link" href="contact.html">Contact Us</a>
+        <a href="/areas">Areas</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/faq">FAQ</a>
+        <a class="contact-nav-link" href="/contact">Contact Us</a>
       </nav>
     </header>
 
@@ -234,8 +274,8 @@
         </p>
         <div class="hero-actions">
           <a class="button primary" href="tel:02080641412"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" /></svg><span>Call 020 8064 1412</span></a>
-          <a class="button whatsapp" href="https://wa.me/447877056734" target="_blank" rel="noopener"><span>WhatsApp your photos</span></a>
-          <a class="button secondary" href="contact.html">Request a clearance quote</a>
+          <a class="button whatsapp" href="https://wa.me/447877056734?text=Hi%2C%20I%27d%20like%20a%20house%20clearance%20quote%20in%20Harrow" target="_blank" rel="noopener"><span>WhatsApp your photos</span></a>
+          <a class="button secondary" href="#quote">Quick quote</a>
         </div>
         <p class="clearance-hero-trust">Fully insured &middot; Free quotes &middot; Often same day</p>
       </section>
@@ -257,13 +297,13 @@
               <li>Probate and end-of-tenancy clear-outs</li>
             </ul>
           </div>
-          <img
+          <picture><source srcset="assets/house-clearance-work-truck.webp" type="image/webp" /><img
             src="assets/house-clearance-work-truck.jpg"
             alt="TurnBright van loaded after a house clearance job"
             width="1254"
             height="1254"
             decoding="async"
-           loading="lazy" />
+           loading="lazy" /></picture>
         </div>
       </section>
 
@@ -292,7 +332,96 @@
           <span>HA2</span>
           <span>HA3</span>
         </div>
-        <p class="clearance-areas-link"><a class="text-link" href="/house-clearance">All house clearance services</a> &middot; <a class="text-link" href="/house-clearance-barnet">House clearance Barnet</a> &middot; <a class="text-link" href="/house-clearance-hertfordshire">House clearance Hertfordshire</a> &middot; <a class="text-link" href="/probate-clearance">Probate &amp; bereavement clearance</a> &middot; <a class="text-link" href="/office-clearance">Office clearance</a> &middot; <a class="text-link" href="/rubbish-removal">Rubbish removal</a> &middot; <a class="text-link" href="areas.html">Areas we cover</a></p>
+        <p class="clearance-areas-link"><a class="text-link" href="/house-clearance">All house clearance services</a> &middot; <a class="text-link" href="/house-clearance-barnet">House clearance Barnet</a> &middot; <a class="text-link" href="/house-clearance-hertfordshire">House clearance Hertfordshire</a> &middot; <a class="text-link" href="/probate-clearance">Probate &amp; bereavement clearance</a> &middot; <a class="text-link" href="/office-clearance">Office clearance</a> &middot; <a class="text-link" href="/rubbish-removal">Rubbish removal</a> &middot; <a class="text-link" href="/areas">Areas we cover</a></p>
+      </section>
+
+      <section class="section clearance-why-section" aria-labelledby="harrow-local-title">
+        <div class="section-heading">
+          <p class="eyebrow">Local clearance</p>
+          <h2 id="harrow-local-title">House clearance across Harrow, Pinner and Stanmore</h2>
+          <p class="clearance-work-intro">TurnBright clears homes and flats across Harrow, including Harrow Town, Wealdstone, Pinner, Stanmore, Kenton and Rayners Lane. Family houses in Pinner and Stanmore often include lofts, garages and sheds, while Wealdstone jobs are often end-of-tenancy clear-outs. Send photos and your postcode for a free quote.</p>
+        </div>
+      </section>
+
+      <section class="section clearance-faq-section" aria-labelledby="harrow-faq-title">
+        <div class="section-heading">
+          <p class="eyebrow">Harrow FAQs</p>
+          <h2 id="harrow-faq-title">House clearance Harrow: your questions</h2>
+        </div>
+        <div class="clearance-faq">
+          <details>
+            <summary>Which parts of Harrow do you cover?</summary>
+            <p>We cover the London Borough of Harrow, including Harrow Town, Wealdstone, Pinner, Stanmore, Kenton, Rayners Lane and nearby Northwood. Send your postcode to confirm availability.</p>
+          </details>
+          <details>
+            <summary>How much does house clearance in Harrow cost?</summary>
+            <p>Clearances start from &pound;50 for a small pile of waste. Larger jobs are priced on volume, access, floor level and parking, with a free quote before any work begins.</p>
+          </details>
+          <details>
+            <summary>Can you clear lofts and garages in Harrow?</summary>
+            <p>Yes. We clear lofts, garages and sheds as part of a house clearance or as a smaller load. Photos help us quote accurately.</p>
+          </details>
+          <details>
+            <summary>Do you offer probate clearance in Harrow?</summary>
+            <p>Yes. We work at the family&rsquo;s pace, collect keys from executors or solicitors when needed, and set aside keepsakes before the rest is cleared.</p>
+          </details>
+        </div>
+      </section>
+
+            <section class="quote-form-section" id="quote" aria-labelledby="quote-form-title">
+        <div class="quote-form-inner">
+          <div class="quote-form-intro">
+            <p class="eyebrow">Quick quote</p>
+            <h2 id="quote-form-title">Send photos for a quote</h2>
+            <p>Photos and postcode are enough. Floor is optional. We reply the same day when we can.</p>
+          </div>
+          <form class="quote-form" name="quote" method="POST" action="/thank-you.html" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="quote" />
+            <p class="hidden-field"><label>Do not fill this in <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <div class="quote-form-grid">
+              <label>Name
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>Phone
+                <input type="tel" name="phone" autocomplete="tel" required />
+              </label>
+              <label class="quote-span-2">Postcode
+                <input type="text" name="postcode" autocomplete="postal-code" required />
+              </label>
+              <label>Floor (optional)
+                <select name="floor">
+                  <option value="" selected>Select floor (optional)</option>
+                  <option value="Ground floor">Ground floor</option>
+                  <option value="1st floor">1st floor</option>
+                  <option value="2nd floor">2nd floor</option>
+                  <option value="3rd floor or higher">3rd floor or higher</option>
+                </select>
+              </label>
+              <label>Lift?
+                <select name="lift">
+                  <option value="" disabled selected>Select</option>
+                  <option value="Yes">Yes</option>
+                  <option value="No">No</option>
+                  <option value="Not sure">Not sure</option>
+                </select>
+              </label>
+            </div>
+            <label>Short description
+              <textarea name="description" rows="3" maxlength="600" placeholder="What needs clearing?"></textarea>
+            </label>
+            <label>Photos
+              <input type="file" name="photo-1" accept="image/*" />
+            </label>
+            <label class="quote-photo-extra">More photos
+              <input type="file" name="photo-2" accept="image/*" />
+            </label>
+            <label class="quote-photo-extra">More photos
+              <input type="file" name="photo-3" accept="image/*" />
+            </label>
+            <button class="button primary" type="submit">Send quote request</button>
+            <p class="form-hint">Or WhatsApp photos to <a href="https://wa.me/447877056734?text=Hi%2C%20I%27d%20like%20a%20house%20clearance%20quote%20in%20Harrow">07877 056734</a>.</p>
+          </form>
+        </div>
       </section>
 
       <section class="contact-section clearance-cta" aria-labelledby="harrow-cta-title">
@@ -302,8 +431,8 @@
           <p>Tell us what needs to go, the floor level, access and your postcode.</p>
           <div class="contact-actions">
             <a class="button primary" href="tel:02080641412"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" /></svg><span>Call 020 8064 1412</span></a>
-            <a class="button whatsapp" href="https://wa.me/447877056734" target="_blank" rel="noopener"><span>WhatsApp your photos</span></a>
-            <a class="button secondary" href="contact.html">Use the contact form</a>
+            <a class="button whatsapp" href="https://wa.me/447877056734?text=Hi%2C%20I%27d%20like%20a%20house%20clearance%20quote%20in%20Harrow" target="_blank" rel="noopener"><span>WhatsApp your photos</span></a>
+            <a class="button secondary" href="/contact">Use the contact form</a>
           </div>
         </div>
       </section>
@@ -315,15 +444,15 @@
         <p>Gardening, landscaping, fencing and house clearance services across Greater London and surrounding counties.</p>
       </div>
       <div class="footer-links">
-        <a href="gardening.html">Gardening</a>
-        <a href="landscaping.html">Landscaping</a>
+        <a href="/gardening">Gardening</a>
+        <a href="/landscaping">Landscaping</a>
         <a href="/house-clearance">House Clearance</a>
         <a href="/probate-clearance">Probate Clearance</a>
         <a href="/rubbish-removal">Rubbish Removal</a>
-        <a href="areas.html">Areas We Cover</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="/areas">Areas We Cover</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+        <a href="/terms">Terms &amp; Conditions</a>
         <a href="safeguarding-policy.html">Safeguarding Policy</a>
         <a href="complaints-procedure.html">Complaints Procedure</a>
         <a href="https://wa.me/447877056734">WhatsApp</a>
@@ -331,6 +460,17 @@
         <a href="https://www.tiktok.com/@turnbrightgardens" target="_blank" rel="noopener">TikTok</a>
       </div>
     </footer>
+    <nav class="mobile-cta-bar" aria-label="Quick contact">
+      <a class="mobile-cta-call" href="tel:02080641412">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+        <span>Call</span>
+      </a>
+      <a class="mobile-cta-whatsapp" href="https://wa.me/447877056734?text=Hi%2C%20I'd%20like%20a%20house%20clearance%20quote%20in%20Harrow" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </nav>
+
     <a class="sticky-whatsapp" href="https://wa.me/447877056734?text=Hi%2C%20I%27d%20like%20to%20get%20a%20quote%20for%20a%20clearance" target="_blank" rel="noopener" aria-label="WhatsApp TurnBright for a clearance quote">
       <svg class="sticky-whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
       <span class="sticky-whatsapp-label">WhatsApp</span>
